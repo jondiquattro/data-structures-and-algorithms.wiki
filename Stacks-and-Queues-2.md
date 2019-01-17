@@ -1,0 +1,3 @@
+Stacks are a data structure that work on a last in last out order and are found all over in computing, and can often be used in support of other data structure operations, for instance a text editor or document software might use a stack to track changes in the document. The way it works is when an item is pushed on to the stack it becomes the top of the stack, and later when you pop off the stack the most recent item is returned.
+
+Queues are very similar to stacks except that they use the first in first out approach, and are also used in support of other data structure operations, for instance queues can be used in a breadth first search of a binary tree to keep track of all the visited nodes and there values.
